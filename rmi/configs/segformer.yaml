@@ -1,0 +1,30 @@
+model: segformer_b2
+classes:
+  - lane_center_dashed
+  - lane_center_solid
+  - lane_edge_solid
+  - stop_bar
+  - crosswalk
+  - hatched
+train:
+  image_size: 1024
+  batch_size: 8
+  epochs: 80
+  lr: 6e-5
+  weight_decay: 0.01
+  loss: ce+dice
+  class_weights: [1.5,1.2,1.2,1.0,1.0,1.0]
+  augmentations:
+    brightness_contrast: true
+    gaussian_noise: true
+    motion_blur: true
+    perspective: 0.04
+    rotate_deg: 7
+    hue_sat: 6
+    shadows: true
+val:
+  image_size: 1024
+paths:
+  images: data/tiles/images
+  masks: data/tiles/masks
+  out_dir: data/models/segformer

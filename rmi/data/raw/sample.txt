@@ -1,0 +1,2 @@
+This is a placeholder for sample road imagery.
+Place your GeoTIFF or PNG files here for processing.

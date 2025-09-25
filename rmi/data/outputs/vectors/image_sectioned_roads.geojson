@@ -1,0 +1,7 @@
+{
+"type": "FeatureCollection",
+"name": "image_sectioned_roads",
+"features": [
+{ "type": "Feature", "properties": { "id": 0, "type": "curved_section", "area_pixels": 2805.0, "method": "road_sectioning" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1125.0, 422.0 ], [ 1155.0, 444.0 ], [ 1114.0, 465.0 ], [ 1058.0, 456.0 ], [ 1065.0, 429.0 ], [ 1125.0, 422.0 ] ] ] } }
+]
+}
